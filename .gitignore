@@ -1,0 +1,14 @@
+# 忽略虛擬環境 (絕對不要上傳這個)
+venv/
+
+# 忽略巨大的訓練資料集 (GitHub 不收大檔案)
+data/
+
+# 忽略測試用的音訊檔
+*.wav
+*.mp3
+
+# 忽略 Python 產生的暫存垃圾
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
